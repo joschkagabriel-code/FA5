@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#0f766e);
+}
+
+
+.container{
+    width:100%;
+    max-width:520px;
+}
+
+
+.card{
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+    border:1px solid rgba(255,255,255,0.3);
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+
+.banner{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+h2{
+    text-align:center;
+    color:#0f172a;
+    margin-bottom:15px;
+    font-size:24px;
+    letter-spacing:0.5px;
+}
+
+
+label{
+    display:block;
+    margin-top:12px;
+    margin-bottom:6px;
+    color:#0f766e;
+    font-weight:600;
+    font-size:14px;
+}
+
+
+input{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:2px solid #e2e8f0;
+    background:#f8fafc;
+    transition:0.3s ease;
+}
+
+input:focus{
+    outline:none;
+    border-color:#14b8a6;
+    box-shadow:0 0 0 3px rgba(20,184,166,0.2);
+}
+
+
+button{
+    width:100%;
+    margin-top:18px;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#14b8a6,#0f766e);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:scale(1.03);
+    background:linear-gradient(135deg,#0f766e,#115e59);
+}
+
+
+.result{
+    margin-top:18px;
+    padding:18px;
+    background:linear-gradient(135deg,#ecfeff,#f0fdfa);
+    border-left:6px solid #14b8a6;
+    border-radius:15px;
+    text-align:left;
+}
+
+
+.item{
+    padding:10px;
+    margin:6px 0;
+    background:#ffffff;
+    border-radius:10px;
+    border:1px solid #e2e8f0;
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+}
+
+
+.item span{
+    color:#0f766e;
+    font-weight:700;
+}
+
+
+.error{
+    color:#dc2626;
+    font-weight:600;
+    text-align:center;
+    margin-top:10px;
+}
