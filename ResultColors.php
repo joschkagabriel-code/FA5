@@ -20,7 +20,7 @@ session_start();
 
 <div class="result">
 
-    <h3>Session Results</h3>
+    <h3>Results</h3>
 
     <div class="item">
         <span>Color 1</span>

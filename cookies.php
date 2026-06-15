@@ -14,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Cookies Result</title>
+<title>Result</title>
 <link rel="stylesheet" href="style.css">
 
 <script>
@@ -40,7 +40,7 @@ function showResults(){
 
 <div class="card">
 
-<h2>Personal Info (Cookies)</h2>
+<h2>Personal Info</h2>
 
 <form method="post">
     <label>First Name</label>
@@ -52,27 +52,25 @@ function showResults(){
     <label>Last Name</label>
     <input type="text" name="lastname" pattern="[A-Za-z ]+" required>
 
-    <button type="submit">Save Cookies</button>
+    <button type="submit">Save</button>
 </form>
 
 <?php
 if (isset($_COOKIE['firstname'])) {
 
-    $fullName = $_COOKIE['firstname'] . " " . $_COOKIE['middlename'] . " " . $_COOKIE['lastname'];
-
     echo "<div class='result' id='r10' style='display:none;'>";
     echo "<strong>After 10 seconds:</strong><br>";
-    echo $fullName;
+    echo $_COOKIE['firstname'];
     echo "</div>";
 
     echo "<div class='result' id='r20' style='display:none;'>";
     echo "<strong>After 20 seconds:</strong><br>";
-    echo $fullName;
+    echo $_COOKIE['middlename'];
     echo "</div>";
 
     echo "<div class='result' id='r30' style='display:none;'>";
     echo "<strong>After 30 seconds:</strong><br>";
-    echo $fullName;
+    echo $_COOKIE['lastname'];
     echo "</div>";
 }
 ?>
